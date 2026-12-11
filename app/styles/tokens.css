@@ -1,0 +1,87 @@
+/* Dune Archive — generated from tokens.json */
+:root, [data-theme="night"] {
+  --surface-100: #0b0805;
+  --surface-200: #15100a;
+  --surface-300: #21180e;
+  --line: #3a2b1a;
+  --line-strong: #7a6141;
+  --ink: #f2e6d0;
+  --ink-muted: #b8a487;
+  --ink-faint: #998669;
+  --spice: #e08a2c;
+  --spice-bright: #f6b45c;
+  --on-spice: #1a0f05;
+  --gold: #d4a24c;
+  --sand: #c9a56b;
+  --sand-deep: #6b4a26;
+  --ibad: #4a9be8;
+  --blood: #e0614a;
+  --house-atreides: #7fa36a;
+  --house-harkonnen: #b9b9b2;
+  --house-corrino: #d65a45;
+  --house-bene-gesserit: #a897c9;
+  --house-fremen: var(--ibad);
+  --house-guild: #4fb3a9;
+  --scrim: rgba(5,3,1,0.78);
+  --glow-spice: 0 0 28px rgba(224,138,44,0.45);
+  --glow-ibad: 0 0 24px rgba(74,155,232,0.5);
+  --lift: 0 18px 40px rgba(0,0,0,0.6);
+}
+[data-theme="day"] {
+  --surface-100: #efe3cc;
+  --surface-200: #e6d6b8;
+  --surface-300: #f8f0e0;
+  --line: #bfa57a;
+  --line-strong: #7c6440;
+  --ink: #24180c;
+  --ink-muted: #54412b;
+  --ink-faint: #6a5436;
+  --spice: #96480f;
+  --spice-bright: #a9561a;
+  --on-spice: #fff6e8;
+  --gold: #71501a;
+  --sand: #c9a56b;
+  --sand-deep: #a77b45;
+  --ibad: #1f5f9e;
+  --blood: #a3311d;
+  --house-atreides: #3f6630;
+  --house-harkonnen: #3c3c38;
+  --house-corrino: #9a2c1e;
+  --house-bene-gesserit: #5b4a80;
+  --house-fremen: var(--ibad);
+  --house-guild: #1a5f5a;
+  --scrim: rgba(36,24,12,0.55);
+  --glow-spice: 0 0 0 1px rgba(150,72,15,0.35);
+  --glow-ibad: 0 0 0 1px rgba(31,95,158,0.4);
+  --lift: 0 14px 30px rgba(60,38,12,0.22);
+}
+:root {
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --space-24: 96px;
+  --radius-none: 0;
+  --radius-sm: 2px;
+  --radius-md: 6px;
+  --radius-pill: 999px;
+  --font-display: Syncopate, "Arial Black", sans-serif;
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: Manrope, "Segoe UI", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+}
+.display-xl { font-family: var(--font-display); font-size: 88px; line-height: 0.95; font-weight: 700; letter-spacing: 0.04em; }
+.display-l { font-family: var(--font-display); font-size: 56px; line-height: 0.98; font-weight: 700; letter-spacing: 0.03em; }
+.title { font-family: var(--font-display); font-size: 28px; line-height: 1.1; font-weight: 700; letter-spacing: 0.04em; }
+.card-title { font-family: var(--font-display); font-size: 13px; line-height: 1.3; font-weight: 700; letter-spacing: 0.06em; }
+.numeral { font-family: var(--font-display); font-size: 44px; line-height: 1; font-weight: 700; letter-spacing: 0.02em; }
+.quote { font-family: var(--font-serif); font-size: 24px; line-height: 1.35; font-weight: 500; font-style: italic; }
+.lore-lead { font-family: var(--font-serif); font-size: 20px; line-height: 1.5; font-weight: 500; }
+.body { font-family: var(--font-sans); font-size: 16px; line-height: 1.65; font-weight: 400; }
+.body-s { font-family: var(--font-sans); font-size: 14px; line-height: 1.55; font-weight: 400; }
+.label { font-family: var(--font-sans); font-size: 12px; line-height: 1.3; font-weight: 700; letter-spacing: 0.14em; }
+.eyebrow { font-family: var(--font-mono); font-size: 11px; line-height: 1.4; font-weight: 500; letter-spacing: 0.32em; }
+.meta { font-family: var(--font-mono); font-size: 12px; line-height: 1.4; font-weight: 400; letter-spacing: 0.04em; }
