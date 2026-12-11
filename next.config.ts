@@ -3,11 +3,13 @@ import type { NextConfig } from 'next';
 const dev = process.env.NODE_ENV === 'development';
 
 // Every outside host the site loads from: posters, covers, cast photos and trailers.
+// Open Library covers redirect to archive.org and then to an ia*.us.archive.org server;
+// CSP checks every hop, so those hosts must be allowed too.
 const csp = [
   "default-src 'self'",
   `script-src 'self' 'unsafe-inline'${dev ? " 'unsafe-eval'" : ''}`,
   "style-src 'self' 'unsafe-inline'",
-  "img-src 'self' data: blob: https://image.tmdb.org https://covers.openlibrary.org https://preview.redd.it https://apj.co.uk",
+  "img-src 'self' data: blob: https://image.tmdb.org https://covers.openlibrary.org https://archive.org https://*.archive.org https://preview.redd.it https://apj.co.uk",
   "font-src 'self' data:",
   `connect-src 'self'${dev ? ' ws: wss:' : ''}`,
   'frame-src https://www.youtube-nocookie.com',
